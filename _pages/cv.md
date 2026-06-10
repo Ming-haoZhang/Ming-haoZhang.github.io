@@ -11,20 +11,22 @@ redirect_from:
 
 Education
 ======
-* M.S. in Computer Science and Technology, Yanshan University (in progress)
-* B.S. in (placeholder — your undergraduate major), (your university), (year)
+* **M.S. in Computer Science and Technology**, Yanshan University, Qinhuangdao, China — Sep. 2024 to Jun. 2027 (expected)
+  * GPA: 85.9/100
+* **B.Eng. in Computer Science and Technology**, Yanshan University, Qinhuangdao, China — Sep. 2019 to Jun. 2023
+  * GPA: 80.9/100
+  * Dissertation: *COVID-19 Detection Based on Cough Sound Feature Extraction*
 
-Research Experience
+Academic Experience
 ======
-* (placeholder — e.g., research project name, time period)
-  * Brief description of your work
-  * Supervisor: (name)
-
-Skills
-======
-* (placeholder — Skill 1, e.g., Python)
-* (placeholder — Skill 2, e.g., Deep Learning frameworks)
-* (placeholder — Skill 3)
+* **AI Intelligent Monitoring and Clinical Data Laboratory**, Health-care Industrial Technology Research Institute — Sep. 2024 to Present
+  * Conduct research on longitudinal 3D brain MRI generation, counterfactual medical image synthesis, and generative modeling for Alzheimer's disease progression.
+  * Developed **EvoFlow**, an evolution-guided conditional flow matching framework for identity-preserving future brain MRI prediction, as the student first author.
+  * Contributed as a student second author to a *Medical Image Analysis* submission on counterfactual intervention of 3D MRI for longitudinal phenotype generation in Alzheimer's disease, which models clinically meaningful biomarker interventions through SCM-guided diffeomorphic deformation and longitudinal generation.
+  * Modeled inter-visit anatomical evolution as low-energy residual fields guided by historical image differences, ROI trajectories, and clinical priors.
+  * Evaluated longitudinal T1-weighted MRI cohorts including ADNI using image-fidelity metrics, regional volumetric consistency, temporal prediction performance, and ablation studies.
+  * Compared proposed methods with GAN-, diffusion-, deformation-, and residual-learning baselines for longitudinal MRI generation and disease progression modeling.
+  * Contributed to an NSFC proposal through literature review, research-plan organization, technical-route design, and academic writing.
 
 Publications
 ======
@@ -32,6 +34,38 @@ Publications
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
 
-Honors and Awards
+Teaching & Public Service
 ======
-* (placeholder — award name, year)
+* **Senior High School Mathematics Teacher**, Graduate Student Volunteer Teaching Program, Butuo Middle School, Butuo, Sichuan, China — Sep. 2023 to Jul. 2024
+  * Taught Grade 10 mathematics and designed lesson plans, classroom exercises, and review materials for students with diverse academic foundations.
+  * Provided academic mentoring and daily student support in a rural education setting through one academic year of full-time teaching.
+  * Participated in the Tencent SSV Digital Volunteer Teaching Project, supporting remote volunteer teaching and educational inclusion.
+* **Volunteer**, Beijing 2022 Olympic and Paralympic Winter Games, Zhangjiakou, Hebei, China — Feb. 2022 to Mar. 2022
+  * Served in the media operations functional area at the National Biathlon Centre.
+  * Supported photography, videography, press-related documentation, work records, and daily media-support tasks during the Games.
+
+Leadership & Campus Service
+======
+* **President**, Student Union, Yanshan University — 2022 to 2023
+  * Led student publicity and media communication work, including event photography, video production, news release, and visual documentation.
+  * Coordinated student teams and cross-department communication for university-level student activities and public-facing reports.
+* **Part-time Deputy Secretary**, Youth League Committee, School of Artificial Intelligence (School of Software), Yanshan University — Jan. 2025 to Jan. 2026
+  * Assisted the Youth League Secretary with daily committee operations, student affairs, activity planning, and campus service initiatives.
+  * Helped organize student-development activities and coordinated publicity, volunteer service, and event execution.
+
+Honors & Awards
+======
+* Graduate First-Class Academic Scholarship, Yanshan University (twice)
+* National First Prize, "AI+" Application Track, 19th "Challenge Cup" National Competition, 2025
+* Provincial Second Prize, "Challenge Cup" Hebei Provincial Competition, 2025
+* National Second Prize, China College Students Process Equipment Practice and Innovation Competition, 2022
+* Provincial Third Prize, China Collegiate Computing Design Contest, 2021
+* Merit Student and Outstanding Communist Youth League Cadre, Yanshan University, 2025
+* Outstanding Volunteer, Zhangjiakou Zone, Beijing 2022 Olympic and Paralympic Winter Games, 2022
+
+Skills & Interests
+======
+* **Languages**: Chinese (native), English (CET-4)
+* **Computer**: Python, PyTorch, Linux
+* **Research**: Medical image processing, deep learning, generative modeling
+* **Interests**: Photography
