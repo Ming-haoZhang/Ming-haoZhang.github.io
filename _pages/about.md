@@ -9,7 +9,7 @@ redirect_from:
 
 Welcome to my personal website! I am Minghao Zhang (张明昊), a master's student in Computer Science and Technology at [Yanshan University](https://www.ysu.edu.cn/), Qinhuangdao, China. I also received my Bachelor of Engineering in Computer Science and Technology from Yanshan University.
 
-I work in the AI Intelligent Monitoring and Clinical Data Laboratory at the Health-care Industrial Technology Research Institute, where my research focuses on **longitudinal brain MRI generation** and **generative modeling for medical image analysis**.
+I work in the [AI Intelligent Monitoring and Clinical Data Laboratory](https://cec.ysu.edu.cn/yjy/info/1014/1104.htm) at the [Health-care Industrial Technology Research Institute](https://cec.ysu.edu.cn/yjy/index.htm), where my research focuses on **longitudinal brain MRI generation** and **generative modeling for medical image analysis**.
 
 Research Interests
 ======

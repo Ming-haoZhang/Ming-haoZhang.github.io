@@ -19,7 +19,7 @@ Education
 
 Academic Experience
 ======
-* **AI Intelligent Monitoring and Clinical Data Laboratory**, Health-care Industrial Technology Research Institute — Sep. 2024 to Present
+* **[AI Intelligent Monitoring and Clinical Data Laboratory](https://cec.ysu.edu.cn/yjy/info/1014/1104.htm)**, [Health-care Industrial Technology Research Institute](https://cec.ysu.edu.cn/yjy/index.htm) — Sep. 2024 to Present
   * Conduct research on longitudinal 3D brain MRI generation, counterfactual medical image synthesis, and generative modeling for Alzheimer's disease progression.
   * Developed **EvoFlow**, an evolution-guided conditional flow matching framework for identity-preserving future brain MRI prediction, as the student first author.
   * Contributed as a student second author to a *Medical Image Analysis* submission on counterfactual intervention of 3D MRI for longitudinal phenotype generation in Alzheimer's disease, which models clinically meaningful biomarker interventions through SCM-guided diffeomorphic deformation and longitudinal generation.
