@@ -4,9 +4,9 @@ This homepage directly adapts https://github.com/w-r-s/w-r-s.github.io at commit
 
 The original README explicitly says: “If you like it💓, feel free to steal this template.” A copy is kept below. Original attribution is retained in the visible footer.
 
-`stylesheet.css`, `assets/academic-glass.css`, `assets/ascii-ocean.js`, cursor artwork, fonts, and the generic landscape assets are copied from upstream. `assets/academic-glass.js` changes only the identity labels and theme-storage key. `index.html` starts from the original HTML and replaces the owner's identity, biography, manuscripts, news, experience, projects, service, awards, and introductory slides with Minghao Zhang's verified content. The original owner's analytics, visitor tracking, CV preview, citation statistics, rankings, and unsupported social profiles were removed.
+`stylesheet.css`, `assets/academic-glass.css`, cursor artwork, fonts, and the generic landscape assets are copied from upstream. The original ocean effect is replaced by `assets/jinx-jump.js`, using a generated transparent pixel Jinx sprite sheet documented in `assets/sprites/README.md`. The two publication framework figures were supplied by Minghao Zhang. `assets/academic-glass.js` changes only the identity labels and theme-storage key. `index.html` starts from the original HTML and replaces the owner's identity, biography, manuscripts, news, experience, projects, service, awards, and introductory slides with Minghao Zhang's verified content. The original owner's analytics, visitor tracking, CV preview, citation statistics, rankings, and unsupported social profiles were removed.
 
-The source and previous site history remain available in Git. Outfit retains its SIL Open Font License in `assets/fonts/Outfit-OFL.txt`. Paper thumbnails are conceptual labels rather than experimental images. No original-owner publication figures are presented as Minghao Zhang's work.
+The source and previous site history remain available in Git. Outfit retains its SIL Open Font License in `assets/fonts/Outfit-OFL.txt`. Paper thumbnails use the user-supplied framework figures. No original-owner publication figures are presented as Minghao Zhang's work.
 
 ## Original README
 
