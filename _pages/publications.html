@@ -4,15 +4,7 @@ title: "Research & Publications"
 permalink: /publications/
 author_profile: false
 ---
-<p class="muted">Working on longitudinal brain MRI generation, generative modeling, and counterfactual medical image synthesis.</p>
+<p class="muted">Longitudinal brain MRI generation, generative modeling, and counterfactual medical image synthesis.</p>
 <p>Both manuscripts below are currently under review.</p>
-{% assign research = site.publications | sort: 'date' | reverse %}
-{% for paper in research %}
-<article class="research-card">
-  <div class="research-card-top"><span class="paper-icon" aria-hidden="true">▤</span><span class="research-status">UNDER REVIEW</span><span class="mono muted">{{ paper.date | date: '%Y' }}</span></div>
-  <h2 class="archive__item-title"><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h2>
-  <p>{{ paper.excerpt | strip_html }}</p>
-  <p>{{ paper.citation }}</p>
-  <div class="paper-meta"><span>{% if paper.permalink contains 'evoflow' %}First student author{% else %}Second student author{% endif %}</span><a href="{{ paper.url | relative_url }}">Read more ↗</a></div>
-</article>
-{% endfor %}
+<h2 class="sr-only">Manuscripts</h2>
+{% include research-list.html %}

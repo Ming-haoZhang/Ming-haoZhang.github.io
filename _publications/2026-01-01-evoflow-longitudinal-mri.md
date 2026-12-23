@@ -1,6 +1,7 @@
 ---
 layout: modern-document
 title: "Evolution-Guided Conditional Flow Matching for Longitudinal Brain 3D MRI Generation"
+authors: 'Dianlong You, <strong>Minghao Zhang</strong>, Cheng Chen, and Shunfu Jin'
 collection: publications
 category: manuscripts
 permalink: /publication/evoflow-longitudinal-mri

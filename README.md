@@ -101,15 +101,17 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 </div>
 
 
-## Modern academic homepage
+## Personal academic homepage
 
-A spacious corporate-inspired design, referencing the broad visual sections of [Tencent](https://www.tencent.com/zh-cn/) and [Alibaba Group](https://www.alibabagroup.com/). All artwork and layout code are original. The site uses the existing Jekyll/Academic Pages engine and content collections.
+This version references the clean academic layout of [Rongsheng Wang's homepage](https://w-r-s.github.io/): a portrait and introduction, floating capsule navigation, publication rows, experience, public projects, service, and awards. Layout code and graphics are original; personal content comes from this repository. No publication images, text, or personal assets were copied from the reference site.
 
-- Homepage: `_pages/about.md`
-- Navigation and footer: `_layouts/modern.html`
-- Research and CV layout: `_layouts/modern-document.html`
-- Typography, colors, responsive and print styles: `assets/css/modern.css`
-- Original decorative flow-field illustration: `images/research-flow.svg` (conceptual artwork, not research data)
-- Papers: `_publications/`; update review-status labels in the homepage and research list as manuscripts progress.
+- Homepage and updates: `_pages/about.md`
+- Shared header, theme initialization, and footer: `_layouts/modern.html`
+- CV and publication detail layout: `_layouts/modern-document.html`
+- Shared publication list: `_includes/research-list.html`
+- Papers and author lists: `_publications/`
+- Public project links: `_data/projects.yml`
+- Styles: `assets/css/modern.css`
+- Theme switching, publication filters, and section navigation: `assets/js/academic.js`
 
-The theme uses system fonts, requires no additional JavaScript, and does not depend on external font services. Main text is 18–20px; metadata remains at least 14px. Build locally with `bundle exec jekyll serve`, or use GitHub Pages.
+Body text is 18px with 14px or larger supporting text. The Outfit variable webfont is hosted locally, with system-font fallbacks and its SIL OFL license included in `assets/fonts/OFL-Outfit.txt`. Dark mode follows the system until a visitor saves a preference. Content and links work without JavaScript; enhanced controls appear when the script loads. Thumbnails are decorative illustrations, not experimental results. Both manuscripts remain explicitly labeled under review. Build with the existing `bundle exec jekyll serve` workflow or GitHub Pages.

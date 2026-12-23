@@ -4,22 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% include seo.html %}
-  <meta name="theme-color" content="#071c39">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="{{ '/images/monogram.svg' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/outfit-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('mhz-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
   <link rel="stylesheet" href="{{ '/assets/css/modern.css' | relative_url }}">
+  <script src="{{ '/assets/js/academic.js' | relative_url }}" defer></script>
 </head>
 <body class="modern-site{% if page.permalink == '/' %} is-home{% endif %}">
+  {% include academic-icons.svg %}
+  <div class="ambient" aria-hidden="true"></div>
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Minghao Zhang home"><span class="brand-mark" aria-hidden="true">M<span>.</span></span><span class="brand-name">Minghao Zhang<span>张明昊</span></span></a>
-      <nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}"{% if page.permalink == '/' %} aria-current="page"{% endif %}>Home</a><a href="{{ '/publications/' | relative_url }}"{% if page.permalink == '/publications/' %} aria-current="page"{% endif %}>Research</a><a href="{{ '/cv/' | relative_url }}"{% if page.permalink == '/cv/' %} aria-current="page"{% endif %}>Experience</a><a class="nav-contact" href="mailto:{{ site.author.email }}">Get in touch <span aria-hidden="true">↗</span></a></nav>
-    </div>
-  </header>
-  <main id="main">{{ content }}</main>
-  <footer class="site-footer">
-    <div class="container footer-main"><a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">M<span>.</span></span><span class="brand-name">Minghao Zhang<span>Research. Explore. Advance.</span></span></a><div class="footer-links"><a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn ↗</a></div></div>
-    <div class="container footer-bottom"><span>© {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.</span><span>Yanshan University · Qinhuangdao, China</span><a href="#main">Back to top ↑</a></div>
-  </footer>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Minghao Zhang home">MZ<span>.</span></a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a data-section="about" href="{{ '/' | relative_url }}#about"{% if page.permalink == '/' %} aria-current="location"{% endif %}>About</a>
+      <a data-section="publications" href="{{ '/' | relative_url }}#publications"{% if page.collection == 'publications' or page.permalink == '/publications/' %} aria-current="page"{% endif %}>Research</a>
+      <a data-section="experience" href="{{ '/' | relative_url }}#experience"{% if page.permalink == '/cv/' %} aria-current="page"{% endif %}>Experience</a>
+      <a data-section="projects-heading" href="{{ '/' | relative_url }}#projects-heading">Projects</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" hidden><svg class="icon theme-moon" aria-hidden="true"><use href="#icon-moon"></use></svg><svg class="icon theme-sun" aria-hidden="true"><use href="#icon-sun"></use></svg></button>
+  </div></header>
+  <main id="main" class="site-main container">{{ content }}</main>
+  <footer class="site-footer container"><span>Minghao Zhang <span class="footer-separator">/</span> 张明昊</span><span>Updated {{ site.time | date: '%B %Y' }}</span><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>

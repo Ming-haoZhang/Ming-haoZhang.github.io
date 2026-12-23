@@ -1,0 +1,12 @@
+<div class="publication-module">
+<div class="publication-filters" role="group" aria-label="Filter publications" hidden><button type="button" data-publication-filter="all" aria-pressed="true">All <span>{{ site.publications | size }}</span></button><button type="button" data-publication-filter="flow" aria-pressed="false">Flow matching</button><button type="button" data-publication-filter="counterfactual" aria-pressed="false">Counterfactual</button></div>
+<p class="sr-only" data-filter-status role="status" aria-live="polite"></p>
+<div class="publication-list">
+{% assign research = site.publications | sort: 'date' | reverse %}
+{% for paper in research %}
+<article class="publication-row research-card" data-topics="{% if paper.permalink contains 'evoflow' %}flow{% else %}counterfactual{% endif %}">
+  <a class="paper-thumbnail{% unless paper.permalink contains 'evoflow' %} paper-thumbnail-alt{% endunless %}" href="{{ paper.url | relative_url }}" aria-label="View {{ paper.title | escape }}"><span class="thumbnail-label">{% if paper.permalink contains 'evoflow' %}EvoFlow{% else %}Counterfactual MRI{% endif %}</span><svg class="thumbnail-flow" viewBox="0 0 240 100" fill="none" aria-hidden="true"><path d="M-20 95C40 95 45 5 110 35s90 70 155-30M-20 87C40 87 45-3 110 27s90 70 155-30M-20 79C40 79 45-11 110 19s90 70 155-30M-20 71C40 71 45-19 110 11s90 70 155-30M-20 103C40 103 45 13 110 43s90 70 155-30M-20 111C40 111 45 21 110 51s90 70 155-30M-20 119C40 119 45 29 110 59s90 70 155-30" stroke="currentColor" stroke-width="1.2"/></svg><span class="thumbnail-caption">{% if paper.permalink contains 'evoflow' %}Longitudinal generation{% else %}Intervention & synthesis{% endif %}</span></a>
+  <div class="publication-copy"><div class="paper-heading"><h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3><span class="review-badge">Under review</span></div><p class="paper-authors">{{ paper.authors }}</p><p class="paper-journal">{{ paper.venue }}</p><div class="paper-links"><a href="{{ paper.url | relative_url }}"><svg class="icon" aria-hidden="true"><use href="#icon-document"></use></svg> Overview</a><span class="author-role">{% if paper.permalink contains 'evoflow' %}First student author{% else %}Second student author{% endif %}</span></div><p class="paper-description">{{ paper.excerpt | strip_html }}</p></div>
+</article>
+{% endfor %}
+</div></div>

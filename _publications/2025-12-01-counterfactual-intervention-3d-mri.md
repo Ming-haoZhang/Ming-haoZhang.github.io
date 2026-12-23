@@ -1,6 +1,7 @@
 ---
 layout: modern-document
 title: "Counterfactual Intervention of 3D MRI for Longitudinal Phenotype Generation in Alzheimer's Disease"
+authors: 'Dianlong You, Cheng Chen, <strong>Minghao Zhang</strong>, and Shunfu Jin'
 collection: publications
 category: manuscripts
 permalink: /publication/counterfactual-intervention-3d-mri
