@@ -1,4 +1,5 @@
 ---
+layout: pixel-document
 title: "Counterfactual Intervention of 3D MRI for Longitudinal Phenotype Generation in Alzheimer's Disease"
 collection: publications
 category: manuscripts

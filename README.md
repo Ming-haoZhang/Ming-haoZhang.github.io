@@ -99,3 +99,17 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 [![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
 [![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
 </div>
+
+
+## Personal pixel garden theme
+
+The homepage, research list, publication details, and CV use an original responsive pixel garden design inspired by the pixel styling of [NES.css](https://nostalgic-css.github.io/NES.css/) and [Pixel Portfolio](https://github.com/bearlike/Pixel-Portfolio-Webite). No template code or artwork was copied. The existing Academic Pages engine and content collections remain in place.
+
+- Homepage: `_pages/about.md`
+- Shared navigation and footer: `_layouts/pixel.html`
+- Research and CV layout: `_layouts/pixel-document.html`
+- Palette, typography, responsive and print styles: `assets/css/pixel.css`
+- Original pixel illustration: `_includes/pixel-landscape.svg`
+- Papers: `_publications/`; update the manuscript status labels on the homepage and research page when review status changes.
+
+Pixelify Sans, DM Sans, and DM Mono load from Google Fonts with local fallback fonts. The theme requires no additional JavaScript or build dependencies. Build locally with the existing `bundle exec jekyll serve` workflow, or let GitHub Pages build the repository.
