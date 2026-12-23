@@ -1,0 +1,727 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head><meta charset="utf-8">
+  <title>Minghao Zhang | 张明昊</title>
+  <meta name="author" content="Minghao Zhang">
+  <meta name="description" content="Minghao Zhang is a master's student at Yanshan University researching longitudinal brain MRI generation and generative modeling for medical image analysis.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Minghao Zhang | 张明昊">
+  <meta property="og:description" content="Minghao Zhang is a master's student at Yanshan University researching longitudinal brain MRI generation and generative modeling for medical image analysis.">
+  <meta property="og:url" content="https://ming-haozhang.github.io/">
+  <meta property="og:image" content="https://ming-haozhang.github.io/images/profile.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Portrait of Minghao Zhang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Minghao Zhang | 张明昊">
+  <meta name="twitter:description" content="Minghao Zhang is a master's student at Yanshan University researching longitudinal brain MRI generation and generative modeling for medical image analysis.">
+  <meta name="twitter:image" content="https://ming-haozhang.github.io/images/profile.png">
+  <meta name="twitter:image:alt" content="Portrait of Minghao Zhang">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=20261211-academic2">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="images/icon/mobius.svg">
+  <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/academic-glass.css?v=20261213-5">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem('mhz-original-theme') || 'light'; } catch (_) {}
+  </script>
+</head>
+<body>
+  <canvas id="whale-water" aria-hidden="true"></canvas>
+  <script defer src="assets/ascii-ocean.js"></script>
+  <div class="reading-progress" aria-hidden="true"></div>
+  <header class="glass-header">
+    <a class="glass-monogram" href="#about" aria-label="Minghao Zhang — home"><canvas width="96" height="96" aria-hidden="true">MZ.</canvas></a>
+    <nav class="glass-nav" aria-label="Main navigation">
+      <span class="glass-nav-indicator" aria-hidden="true"></span>
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research-heading">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects-heading">Projects</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+      <svg class="moon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"></path></svg>
+      <svg class="sun" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"></path></svg>
+    </button>
+  </header>
+  <section id="about" class="profile" aria-labelledby="profile-name">
+  <aside>
+    <div class="portrait-frame">
+      <img src="images/profile.png" alt="Minghao Zhang">
+      <nav class="portrait-dock" aria-label="Contact and profiles"><a aria-label="Copy email" data-hint="Copy email" href="mailto:mhzhang60@gmail.com" id="email-copy" class="email-link" title="Click to copy email">
+                  <svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                    <path d="m3 7 9 6 9-6"></path>
+                  </svg></a>
+<a aria-label="CV" data-hint="CV" href="/cv/">
+                  <svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+                    <path d="M14 2v6h6"></path>
+                    <path d="M8 13h8"></path>
+                    <path d="M8 17h5"></path>
+                  </svg></a>
+<a aria-label="LinkedIn" data-hint="LinkedIn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/minghaozhang87b2693a5/"><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7 10v7m4 0v-7m0 3c0-4 6-4 6 0v4"></path><circle cx="7" cy="7" r="1"></circle></svg></a>
+<a aria-label="ORCID" data-hint="ORCID" target="_blank" rel="noopener noreferrer" href="https://orcid.org/0009-0000-7428-6054"><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"></circle><path d="M8 10v7m4-7h2a3.5 3.5 0 0 1 0 7h-2z"></path><circle cx="8" cy="7" r=".7" fill="currentColor"></circle></svg></a>
+<a aria-label="GitHub" data-hint="GitHub" target="_blank" rel="noopener noreferrer" href="https://github.com/Ming-haoZhang">
+                  <svg aria-hidden="true" viewbox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+                  </svg></a>
+</nav>
+    </div>
+    <div class="profile-meta"><a href="mailto:mhzhang60@gmail.com">mhzhang60@gmail.com</a>
+    <div class="metrics"><img src="images/msc-badge.svg" height="20" alt="Master’s student"><img src="images/research-badge.svg" height="20" alt="Medical imaging research"></div>
+    <div class="intro-launch">
+    <button id="intro-play" type="button" aria-haspopup="dialog" aria-controls="intro-story">
+      <svg width="24" height="24" viewbox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="12" fill="currentColor"></circle>
+        <path fill="var(--page)" d="M9.4 7.9a.65.65 0 0 1 1-.55l6.25 4.1a.65.65 0 0 1 0 1.1l-6.25 4.1a.65.65 0 0 1-1-.55Z"></path>
+      </svg>
+      <span lang="en">Meet me</span>
+      <span class="intro-line" aria-hidden="true">
+        <svg viewbox="0 0 64 22" preserveaspectratio="none" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path vector-effect="non-scaling-stroke" d="M-64 11 h12 q2 0 3-2 t3 0 q1 2 3 2 h3 l2 3 3-12 4 16 3-7 h4 c3 0 3-3.5 6-3.5 s3 3.5 6 3.5 h12 h12 q2 0 3-2 t3 0 q1 2 3 2 h3 l2 3 3-12 4 16 3-7 h4 c3 0 3-3.5 6-3.5 s3 3.5 6 3.5 h12"></path>
+        </svg>
+      </span>
+      <time datetime="PT52S">0:52</time>
+    </button>
+    </div>
+    </div>
+  </aside>
+  <div class="biography">
+    <div class="profile-names">
+      <h1 id="profile-name">Minghao Zhang</h1>
+    <button type="button" id="astronaut-btn" title="点击复制简介" aria-label="张明昊，点击复制简介">张明昊 <svg width="15" height="15" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"></rect><path d="M15 5V3H3v13h2"></path></svg></button>
+    </div>
+    <p>I am a master's student in Computer Science and Technology at <a href="https://www.ysu.edu.cn/">Yanshan University</a>. I work at the <a href="https://cec.ysu.edu.cn/yjy/info/1014/1104.htm">AI Intelligent Monitoring and Clinical Data Laboratory</a>, part of the <a href="https://cec.ysu.edu.cn/yjy/index.htm">Health-care Industrial Technology Research Institute</a>.</p><p>My research focuses on <strong>longitudinal brain MRI generation</strong> and <strong>generative modeling for medical image analysis</strong>, including conditional flow matching, counterfactual medical image synthesis, and Alzheimer's disease progression modeling.</p><p>I developed <a href="/publication/evoflow-longitudinal-mri">EvoFlow</a> as the first student author and contributed to a study on counterfactual intervention of 3D MRI. Beyond research, I enjoy photography. I also spent a year as a volunteer mathematics teacher in Sichuan and volunteered at the Beijing 2022 Winter Games.</p></div>
+</section>
+  <dialog id="intro-story" lang="zh-CN" aria-label="认识张明昊">
+    <div class="intro-sky" aria-hidden="true"><canvas id="intro-flock"></canvas></div>
+    <header>
+      <div class="intro-track" aria-hidden="true"></div>
+      <div class="intro-lang" role="group" aria-label="介绍语言 / Language">
+        <button type="button" data-lang="zh-CN" lang="zh-CN" aria-label="中文" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" data-action="close" autofocus><b>跳过</b> <span aria-hidden="true">×</span></button>
+    </header>
+    <div class="intro-scenes" aria-live="polite" aria-atomic="true">
+      <section class="work-scene" data-backdrop="dawn" data-seconds="8">
+        <img src="images/profile.png" alt="" width="88" height="88">
+        <h2 data-en="Minghao Zhang">张明昊</h2>
+        <ul class="intro-work"><li><h3 data-en="Master’s research">硕士研究</h3><p data-en="Master’s student in Computer Science and Technology at Yanshan University.">燕山大学计算机科学与技术硕士研究生。</p></li><li><h3 data-en="Research environment">研究环境</h3><p data-en="Research at the AI Intelligent Monitoring and Clinical Data Laboratory.">在 AI 智能监测与临床数据实验室开展研究。</p></li><li><h3 data-en="Beyond research">个人兴趣</h3><p data-en="Photography, volunteer teaching, and service at the Beijing 2022 Winter Games.">喜欢摄影，也曾参与支教与冬奥志愿服务。</p></li></ul>
+      </section>
+      <section class="work-scene" data-backdrop="hospital" data-seconds="20" hidden>
+        <h2 data-en="Research interests">我在研究什么</h2>
+        <ul class="intro-work"><li><h3 data-en="Longitudinal brain MRI">纵向脑 MRI 生成</h3><p data-en="Generating brain images to model anatomical change over time.">研究大脑随时间变化的影像生成。</p></li><li><h3 data-en="Conditional flow matching">条件流匹配</h3><p data-en="Exploring identity-preserving prediction of future brain MRI.">探索保持个体身份一致性的未来脑 MRI 预测。</p></li><li><h3 data-en="Counterfactual medical imaging">反事实医学影像</h3><p data-en="Studying biomarker interventions and longitudinal phenotype generation.">研究临床生物标志物干预与纵向表型生成。</p></li></ul>
+      </section>
+      <section class="work-scene" data-backdrop="life" data-seconds="10" hidden>
+        <h2 data-en="Current research">近期研究</h2>
+        <ul class="intro-work"><li><h3 data-en="EvoFlow">EvoFlow</h3><p data-en="First student author; manuscript under review at IEEE Transactions on Image Processing.">第一学生作者，论文正在 IEEE Transactions on Image Processing 审稿。</p></li><li><h3 data-en="Counterfactual 3D MRI">反事实 3D MRI</h3><p data-en="Second student author; manuscript under review at Medical Image Analysis.">第二学生作者，论文正在 Medical Image Analysis 审稿。</p></li><li><h3 data-en="Public projects">公开项目</h3><p data-en="Sharing course-note translations and data analysis code.">分享流匹配与扩散模型课程译稿和数据分析代码。</p></li></ul>
+      </section>
+      <section class="work-scene" data-backdrop="galaxies" data-seconds="7" hidden>
+        <h2 data-en="Learning and service">学习与服务</h2>
+        <ul class="intro-work"><li><h3 data-en="Yanshan University">燕山大学</h3><p data-en="Bachelor’s and master’s studies at Yanshan University.">本科与硕士阶段均就读于燕山大学。</p></li><li><h3 data-en="Volunteer teaching">四川支教</h3><p data-en="Taught high school mathematics at Butuo Middle School, Sichuan, in 2023–2024.">2023—2024 年在四川布拖中学教授高中数学。</p></li></ul>
+      </section>
+      <section class="work-scene" data-backdrop="horizon" data-seconds="7" hidden>
+        <h2 lang="en" data-en="Keep Exploring.">继续探索</h2>
+        <ul class="intro-work"><li><h3 data-en="Research discussions">研究交流</h3><p data-en="Happy to discuss medical imaging, generative models, and new research ideas.">欢迎讨论医学影像、生成模型和有趣的研究问题。</p></li><li><h3 data-en="Get in touch">联系我</h3><p data-en="Email: mhzhang60@gmail.com.">电子邮箱：mhzhang60@gmail.com。</p></li></ul>
+        </section>
+    </div>
+    <div class="intro-bottom">
+      <div class="intro-algorithm"><span lang="en">Powered by</span> <a target="_blank" rel="noopener noreferrer"></a></div>
+    <div class="intro-controls">
+      <button type="button" data-action="prev" aria-label="Previous slide">←</button>
+      <button type="button" data-action="pause">Pause</button>
+      <button type="button" data-action="next" aria-label="Next slide">→</button>
+    </div>
+    </div>
+  </dialog>
+  <main id="academic-content">
+<section id="news" class="reading-section">
+  <div class="section-line">
+    <h2>News</h2>
+    <button type="button" id="all-news" aria-haspopup="dialog" aria-controls="news-archive">All news</button>
+  </div>
+  <ul class="updates"><li class="news-entry"><time class="news-date-badge" datetime="2026-01">2026</time><span><span class="news-highlight">EvoFlow</span> manuscript under review at <i>IEEE Transactions on Image Processing</i>.</span></li><li class="news-entry"><time class="news-date-badge" datetime="2025-12">2025</time><span>Counterfactual 3D MRI manuscript under review at <i>Medical Image Analysis</i>.</span></li><li class="news-entry"><time class="news-date-badge" datetime="2025">2025</time><span><span class="news-highlight">National First Prize</span>, “AI+” Application Track, 19th “Challenge Cup” National Competition.</span></li><li class="news-entry"><time class="news-date-badge" datetime="2024-09">Sep. 2024</time><span>Started my master's studies at Yanshan University.</span></li></ul>
+  <dialog id="news-archive" aria-labelledby="news-archive-title">
+    <div class="archive-panel">
+      <header>
+        <h2 id="news-archive-title">All news</h2>
+        <button type="button" aria-label="Close all news" autofocus>
+          <svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg>
+        </button>
+      </header>
+      <ul class="updates" tabindex="0" aria-label="News archive"></ul>
+    </div>
+  </dialog>
+  <script>
+    (() => {
+      const list = document.querySelector('#news > .updates');
+      const archive = document.getElementById('news-archive');
+      const fullList = archive.querySelector('.updates');
+      const month = item => item.querySelector('time')?.dateTime || '';
+      const entries = Array.from(list.children).sort((a, b) => month(b).localeCompare(month(a)));
+      list.replaceChildren(...entries);
+      document.getElementById('all-news').addEventListener('click', () => {
+        fullList.replaceChildren(...entries.map(item => item.cloneNode(true)));
+        archive.showModal();
+        fullList.scrollTop = 0;
+      });
+      archive.querySelector('button').addEventListener('click', () => archive.close());
+      archive.addEventListener('click', event => {
+        if (event.target === archive) archive.close();
+      });
+    })();
+  </script>
+</section>
+<section class="reading-section" id="research-heading">
+  <div class="section-line"><h2>Publications</h2><a target="_blank" rel="noopener noreferrer" href="/publications/">Research overview ↗</a></div>
+  <style>
+            .tag-filter {
+              display: flex;
+              flex-wrap: wrap;
+              gap: 8px;
+              margin: 16px auto 0;
+              justify-content: center;
+            }
+            .tag-btn {
+              padding: 5px 14px;
+              border-radius: 20px;
+              border: 1px solid rgba(17, 17, 17, 0.18);
+              background: rgba(var(--accent-rgb), 0.06);
+              color: var(--accent-hover);
+              font-size: 13px;
+              cursor: pointer;
+              transition: all 0.2s;
+            }
+            .tag-btn:hover {
+              border-color: rgba(17, 17, 17, 0.36);
+              background: rgba(var(--accent-rgb), 0.1);
+              color: var(--accent-hover);
+            }
+            .tag-btn.active {
+              background: var(--accent);
+              color: #fff;
+              border-color: rgba(17, 17, 17, 0.62);
+              box-shadow: 0 2px 8px rgba(var(--accent-rgb), 0.22);
+            }
+            .tag-count {
+              display: inline-block;
+              background: rgba(0,0,0,0.15);
+              color: inherit;
+              font-size: 11px;
+              font-weight: bold;
+              width: 18px;
+              height: 18px;
+              line-height: 18px;
+              border-radius: 50%;
+              text-align: center;
+              margin-left: 5px;
+              vertical-align: middle;
+            }
+            .tag-btn.active .tag-count {
+              background: rgba(255, 255, 255, 0.22);
+              color: #fff;
+            }
+            .tag-btn:not(.active) .tag-count {
+              background: rgba(var(--accent-rgb), 0.14);
+              color: var(--accent-hover);
+            }
+            .publications-table tr[data-tags] > td {
+              border-top: 1px solid rgba(0, 0, 0, 0.14);
+              border-bottom: 1px solid rgba(0, 0, 0, 0.14);
+              background: #fff;
+              padding-top: 14px !important;
+              padding-bottom: 14px !important;
+            }
+            .publications-table tr[data-tags] > td:last-child > p {
+              margin-top: 6px;
+              margin-bottom: 0;
+            }
+            .publications-table tr[data-tags] > td:last-child > p:empty {
+              display: none;
+            }
+            @media (max-width: 600px) {
+              #paper-blenderlore .publication-authors-shell:not(.expanded) .publication-authors {
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+              }
+            }
+            .publications-table tr[data-tags] > td:first-child {
+              border-left: 1px solid rgba(0, 0, 0, 0.14);
+              border-radius: 8px 0 0 8px;
+              position: relative;
+            }
+            .publications-table tr[data-tags] > td:first-child > .one,
+            .publications-table tr[data-tags] > td:first-child > .publication-wide-figure {
+              margin-top: 10px;
+            }
+            .venue-badge {
+              display: inline-block;
+              padding: 4px 9px;
+              border: 1px solid rgba(0, 0, 0, 0.14);
+              border-radius: 999px;
+              background: rgba(255, 255, 255, 0.94);
+              box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+              color: #444;
+              font-size: 12px;
+              font-style: italic;
+              font-weight: 700;
+              line-height: 1.2;
+              white-space: nowrap;
+            }
+            .venue-badge.accepted {
+              color: #c62828;
+            }
+            .publication-badges {
+              position: absolute;
+              top: 10px;
+              left: 10px;
+              z-index: 4;
+              display: flex;
+              flex-direction: row;
+              align-items: center;
+              gap: 6px;
+            }
+            .publication-badges a {
+              display: block;
+              line-height: 0;
+            }
+            .publications-table img[alt="GitHub Repo stars"] {
+              display: block;
+              height: 20px;
+              margin: 0;
+              border: 1px solid rgba(0, 0, 0, 0.14);
+              border-radius: 6px;
+              background: #fff;
+              box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            }
+            .publications-table tr[data-tags] > td:last-child {
+              border-right: 1px solid rgba(0, 0, 0, 0.14);
+              border-radius: 0 8px 8px 0;
+              padding-left: 4px !important;
+            }
+            .publications-table tr[data-tags].publication-featured > td {
+              background: var(--highlight);
+            }
+
+            /* 自定义复制提示框样式 */
+            .toast-message {
+              position: fixed;
+              top: var(--toast-y, 20px);
+              left: var(--toast-x, 50%);
+              transform: translate(-50%, -120%);
+              background: rgba(255, 255, 255, 0.8);
+              color: #333;
+              padding: 8px 16px;
+              border-radius: 20px;
+              box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+              z-index: 2000;
+              opacity: 0;
+              transition: all 0.3s ease;
+              pointer-events: none;
+              border: 1px solid rgba(0,0,0,0.05);
+            }
+            .toast-message.show {
+              opacity: 1;
+              transform: translate(-50%, -135%);
+            }
+          </style>
+          
+          <div class="tag-filter" id="tagFilter"><button class="tag-btn active" data-tag="all">All</button><button class="tag-btn" data-tag="flow">Flow Matching</button><button class="tag-btn" data-tag="counterfactual">Counterfactual</button><button class="tag-btn" data-tag="medical">Medical</button></div>
+
+          <script>
+            document.addEventListener('DOMContentLoaded', function() {
+              const rows = Array.from(document.querySelectorAll('tr[data-tags]'));
+              const filter = document.getElementById('tagFilter');
+              const toggleRow = document.getElementById('publicationToggleRow');
+              const toggle = document.getElementById('publicationToggle');
+              const maxVisible = 5;
+              let activeTag = 'all';
+              let expanded = false;
+
+              document.querySelectorAll('.tag-btn').forEach(function(btn) {
+                const tag = btn.dataset.tag;
+                const count = tag === 'all' ? rows.length : rows.filter(function(row) {
+                  return row.dataset.tags.split(',').includes(tag);
+                }).length;
+                btn.insertAdjacentHTML('beforeend', '<span class="tag-count">' + count + '</span>');
+              });
+
+              function updatePublications() {
+                const matchingRows = rows.filter(function(row) {
+                  return activeTag === 'all' || row.dataset.tags.split(',').includes(activeTag);
+                });
+
+                rows.forEach(function(row) {
+                  row.style.display = 'none';
+                });
+                matchingRows.forEach(function(row, index) {
+                  if (expanded || index < maxVisible) row.style.display = '';
+                });
+
+                const hasMore = matchingRows.length > maxVisible;
+                toggleRow.style.display = hasMore ? '' : 'none';
+                toggle.textContent = expanded
+                  ? 'Show fewer publications'
+                  : 'Show ' + (matchingRows.length - maxVisible) + ' more publication' + (matchingRows.length - maxVisible === 1 ? '' : 's');
+                toggle.setAttribute('aria-expanded', String(expanded));
+                filter.querySelectorAll('button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.tag === activeTag)));
+                document.dispatchEvent(new Event('papers-changed'));
+              }
+
+              filter.addEventListener('click', function(e) {
+                const btn = e.target.closest('.tag-btn');
+                if (!btn) return;
+                document.querySelectorAll('.tag-btn').forEach(function(item) {
+                  item.classList.remove('active');
+                });
+                btn.classList.add('active');
+                activeTag = btn.dataset.tag;
+                expanded = false;
+                updatePublications();
+              });
+
+              toggle.addEventListener('click', function() {
+                expanded = !expanded;
+                updatePublications();
+              });
+
+              updatePublications();
+            });
+
+            function copyText(text, event) {
+              const showToast = () => {
+                const toast = document.getElementById('toast');
+                if (event) {
+                  const margin = 12;
+                  const x = Math.min(Math.max(event.clientX, margin), window.innerWidth - margin);
+                  const y = Math.min(Math.max(event.clientY, 48), window.innerHeight - margin);
+                  toast.style.setProperty('--toast-x', x + 'px');
+                  toast.style.setProperty('--toast-y', y + 'px');
+                }
+                toast.classList.add('show');
+                setTimeout(() => {
+                  toast.classList.remove('show');
+                }, 2000);
+              };
+
+              navigator.clipboard.writeText(text).then(function() {
+                showToast();
+              }).catch(function(err) {
+                console.error('无法复制: ', err);
+                // 降级方案
+                const textArea = document.createElement("textarea");
+                textArea.value = text;
+                document.body.appendChild(textArea);
+                textArea.select();
+                try {
+                  document.execCommand('copy');
+                  showToast();
+                } catch (err) {
+                  console.error('降级复制失败: ', err);
+                }
+                document.body.removeChild(textArea);
+              });
+            }
+
+            // 复制简介功能
+            document.getElementById('astronaut-btn').addEventListener('click', function(e) {
+              const text = "张明昊，燕山大学计算机科学与技术硕士研究生。研究方向为纵向脑 MRI 生成、条件流匹配和反事实医学影像合成。EvoFlow 第一学生作者，论文在审。";
+              copyText(text, e);
+            });
+
+            document.getElementById('email-copy').addEventListener('click', function(e) {
+              e.preventDefault();
+              copyText('mhzhang60@gmail.com', e);
+            });
+            
+          </script>
+
+	          <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="resource-code" viewbox="0 0 24 24" fill="currentColor">
+                    <path d="M12 .5C5.7.5.6 5.6.6 11.9c0 5 3.3 9.3 7.9 10.8.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 .1.5 2.7 3.2 1.9.1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.1 0 0 1-.3 3.2 1.2.9-.3 1.9-.4 2.9-.4s2 .1 2.9.4c2.2-1.5 3.2-1.2 3.2-1.2.6 1.5.2 2.8.1 3.1.8.9 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.8C23.4 5.6 18.3.5 12 .5Z"></path>
+                  </symbol>
+  <symbol id="resource-paper" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h9l5 5v13H5z M14 3v6h5 M9 13h6M9 17h4"></path></symbol>
+  <symbol id="resource-poster" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3z M12 17v4M8 21h8 M7 8h10M7 12h4m3 0h3"></path></symbol>
+  <symbol id="resource-dataset" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a8 3 0 1 0 16 0a8 3 0 1 0-16 0 M4 6v12a8 3 0 0 0 16 0V6 M4 12a8 3 0 0 0 16 0"></path></symbol>
+  <symbol id="resource-benchmark" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-5m6 5V4m6 12V8"></path></symbol>
+  <symbol id="resource-homepage" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5 10v11h5v-7h4v7h5V10"></path></symbol>
+  <symbol id="resource-human-evaluation" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7a4 4 0 1 1-8 0 4 4 0 1 1 8 0M2 21v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 3 1M14 18l2.5 2.5L22 15"></path></symbol>
+  <symbol id="resource-model" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7zM3 7l9 5 9-5M12 12v10"></path></symbol>
+</svg>
+          <table id="publications" class="publications-table"><tbody><tr data-tags="flow,medical"><td class="paper-media"><button type="button" class="zoom-figure" aria-label="Enlarge evoflow overview"><img src="images/paper/evoflow-overview.svg" alt="evoflow research overview, conceptual illustration"><span aria-hidden="true">⤢</span></button></td><td><a class="paper-title" href="/publication/evoflow-longitudinal-mri"><papertitle>Evolution-Guided Conditional Flow Matching for Longitudinal Brain 3D MRI Generation</papertitle></a> <span class="venue-badge">Under review</span><br>Dianlong You, <strong>Minghao Zhang</strong>, Cheng Chen, and Shunfu Jin<br><i>IEEE Transactions on Image Processing (under review)</i><br><a class="resource-link" href="/publication/evoflow-longitudinal-mri"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#resource-paper"></use></svg>Overview</a> / <span>First student author</span><p>EvoFlow: an evolution-guided conditional flow matching framework for identity-preserving future brain MRI prediction.</p></td></tr><tr data-tags="counterfactual,medical"><td class="paper-media"><button type="button" class="zoom-figure" aria-label="Enlarge counterfactual overview"><img src="images/paper/counterfactual-overview.svg" alt="counterfactual research overview, conceptual illustration"><span aria-hidden="true">⤢</span></button></td><td><a class="paper-title" href="/publication/counterfactual-intervention-3d-mri"><papertitle>Counterfactual Intervention of 3D MRI for Longitudinal Phenotype Generation in Alzheimer's Disease</papertitle></a> <span class="venue-badge">Under review</span><br>Dianlong You, Cheng Chen, <strong>Minghao Zhang</strong>, and Shunfu Jin<br><i>Medical Image Analysis (under review)</i><br><a class="resource-link" href="/publication/counterfactual-intervention-3d-mri"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#resource-paper"></use></svg>Overview</a> / <span>Second student author</span><p>Counterfactual medical image generation via SCM-guided diffeomorphic deformation for longitudinal phenotype generation in Alzheimer's disease.</p></td></tr><tr class="publication-toggle-row" id="publicationToggleRow">
+	            <td colspan="2">
+	              <button class="publication-list-toggle" id="publicationToggle" type="button" aria-expanded="false"></button>
+	            </td>
+	          </tr>
+
+	        </tbody></table>
+	        <script>
+	          (function() {
+	            var rows = document.querySelectorAll('.publications-table tr[data-tags]');
+
+	            rows.forEach(function(row, index) {
+	              var title = row.querySelector('papertitle');
+	              if (!title) return;
+
+	              var titleContainer = title.closest('a') || title;
+	              var firstBreak = titleContainer.nextElementSibling;
+                  if (firstBreak?.classList.contains('venue-badge')) firstBreak = firstBreak.nextElementSibling;
+	              if (!firstBreak || firstBreak.tagName !== 'BR') return;
+
+	              var lastBreak = firstBreak.nextElementSibling;
+	              while (lastBreak && lastBreak.tagName !== 'BR') {
+	                lastBreak = lastBreak.nextElementSibling;
+	              }
+	              if (!lastBreak) return;
+
+	              var authorNodes = [];
+	              var node = firstBreak.nextSibling;
+	              while (node && node !== lastBreak) {
+	                authorNodes.push(node);
+	                node = node.nextSibling;
+	              }
+
+	              var shell = document.createElement('div');
+	              shell.className = 'publication-authors-shell';
+	              var authors = document.createElement('div');
+	              authors.className = 'publication-authors';
+	              authors.id = 'publication-authors-' + index;
+	              authorNodes.forEach(function(authorNode) {
+	                authors.appendChild(authorNode);
+	              });
+
+	              var toggle = document.createElement('button');
+	              toggle.type = 'button';
+	              toggle.className = 'publication-authors-toggle';
+	              toggle.textContent = '▶';
+	              toggle.setAttribute('aria-controls', authors.id);
+	              toggle.setAttribute('aria-expanded', 'false');
+	              toggle.setAttribute('aria-label', 'Expand author list');
+	              toggle.title = 'Expand author list';
+
+	              shell.appendChild(authors);
+	              shell.appendChild(toggle);
+	              firstBreak.parentNode.insertBefore(shell, firstBreak);
+	              firstBreak.remove();
+	              lastBreak.remove();
+
+	              toggle.addEventListener('click', function() {
+	                var expanded = shell.classList.toggle('expanded');
+	                toggle.textContent = expanded ? '▼' : '▶';
+	                toggle.setAttribute('aria-expanded', String(expanded));
+	                toggle.setAttribute('aria-label', expanded ? 'Collapse author list' : 'Expand author list');
+	                toggle.title = expanded ? 'Collapse author list' : 'Expand author list';
+	              });
+	            });
+
+	            function updateAuthorToggles() {
+	              document.querySelectorAll('.publication-authors-shell').forEach(function(shell) {
+	                var authors = shell.querySelector('.publication-authors');
+	                var toggle = shell.querySelector('.publication-authors-toggle');
+	                var wasExpanded = shell.classList.contains('expanded');
+	                if (wasExpanded) shell.classList.remove('expanded');
+	                var hasOverflow = authors.scrollHeight > authors.clientHeight + 1;
+	                if (wasExpanded) shell.classList.add('expanded');
+	                toggle.hidden = !hasOverflow;
+	              });
+	            }
+
+	            updateAuthorToggles();
+                document.addEventListener("papers-changed", updateAuthorToggles);
+	            var resizeFrame;
+	            window.addEventListener('resize', function() {
+	              cancelAnimationFrame(resizeFrame);
+	              resizeFrame = requestAnimationFrame(updateAuthorToggles);
+	            }, { passive: true });
+	          })();
+	        </script>
+
+        </section>
+<section id="experience" class="page-section experience-section" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <ol class="experience-list"><li class="experience-item"><img class="experience-logo" src="images/ysu-mark.svg" alt="Yanshan University" width="88" height="72"><div class="experience-details"><div class="experience-header"><h3><a href="https://cec.ysu.edu.cn/yjy/info/1014/1104.htm">AI Intelligent Monitoring and Clinical Data Laboratory</a></h3><span class="experience-date">2024.09 - Present</span></div><p class="experience-role">Master's Research · Yanshan University</p><div class="experience-outputs">Longitudinal brain MRI generation · Conditional flow matching · Counterfactual synthesis</div></div></li><li class="experience-item"><img class="experience-logo" src="images/ysu-mark.svg" alt="Yanshan University" width="88" height="72"><div class="experience-details"><div class="experience-header"><h3>Yanshan University</h3><span class="experience-date">2024.09 - 2027.06 (expected)</span></div><p class="experience-role">M.S. in Computer Science and Technology</p></div></li><li class="experience-item"><img class="experience-logo" src="images/ysu-mark.svg" alt="Yanshan University" width="88" height="72"><div class="experience-details"><div class="experience-header"><h3>Yanshan University</h3><span class="experience-date">2019.09 - 2023.06</span></div><p class="experience-role">B.Eng. in Computer Science and Technology</p></div></li></ol>
+          </section>
+
+        <section id="projects" class="reading-section">
+<h2 id="projects-heading">Projects</h2>
+<p class="project-motto">🚀 Build in Open. Grow Together.</p>
+<ul id="project-list"><li><a href="https://github.com/Ming-haoZhang/Translate-An-Introduction-to-Flow-Matching-and-Diffusion-Models" target="_blank" rel="noopener"><span>Flow-Matching-Diffusion-CN</span><small><img src="images/profile.png" width="20" height="20" alt="" loading="lazy" decoding="async">Ming-haoZhang</small><span class="stars">☆ 4</span><span class="external" aria-hidden="true">↗</span></a></li><li><a href="https://github.com/Ming-haoZhang/statsbomb_prefixspan_xt_project" target="_blank" rel="noopener"><span>StatsBomb-PrefixSpan-xT</span><small><img src="images/profile.png" width="20" height="20" alt="" loading="lazy" decoding="async">Ming-haoZhang</small><span class="stars">☆ 1</span><span class="external" aria-hidden="true">↗</span></a></li><li><a href="https://github.com/Ming-haoZhang/Ming-haoZhang.github.io" target="_blank" rel="noopener"><span>Academic Homepage</span><small><img src="images/profile.png" width="20" height="20" alt="" loading="lazy" decoding="async">Ming-haoZhang</small><span class="stars">☆ 1</span><span class="external" aria-hidden="true">↗</span></a></li></ul>
+<button type="button" id="more-projects" aria-expanded="false" aria-controls="project-list" hidden>Show all projects</button>
+</section>
+<dialog id="figure-view" aria-label="Publication figure">
+<button type="button" aria-label="Close figure">×</button>
+<img alt="">
+</dialog>
+<section id="service" class="page-section" aria-labelledby="service-title">
+  <h2 id="service-title">Service and Teaching</h2>
+  <dl class="service-list">
+    <div class="service-row">
+      <dt><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 6C9 4 6 3.5 2 4v15c4-.5 7 0 10 2 3-2 6-2.5 10-2V4c-4-.5-7 0-10 2Zm0 0v15M5 8l4 1m-4 3 4 1"></path></svg>Volunteer Teacher</dt>
+      <dd><span>Butuo Middle School</span><span>Sichuan</span><span>High school mathematics</span><span>2023–2024</span></dd>
+    </div>
+    <div class="service-row">
+      <dt><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="5" r="3"></circle><path d="M6 13a6 5 0 0 1 12 0M3 13h18v3H3zM6 16l1 6h10l1-6M19 13V8l2-2"></path></svg>Olympic Volunteer</dt>
+      <dd><span>Beijing 2022 Winter Games</span><span>Media operations</span><span>National Biathlon Centre</span></dd>
+    </div>
+  </dl>
+  </section>
+
+        <section id="awards" class="page-section" aria-labelledby="awards-title">
+  <h2 id="awards-title">Awards and Honors</h2>
+  <ul tabindex="0" aria-labelledby="awards-title"><li><time datetime="2025">2025</time><span><span class="award-icon" aria-hidden="true">🥇</span>National First Prize, “AI+” Application Track, 19th “Challenge Cup” National Competition</span></li><li><time datetime="2025">2025</time><span>Provincial Second Prize, “Challenge Cup” Hebei Provincial Competition</span></li><li><time datetime="2022">2022</time><span><span class="award-icon" aria-hidden="true">🥈</span>National Second Prize, China College Students Process Equipment Practice and Innovation Competition</span></li><li><time datetime="2022">2022</time><span>Outstanding Volunteer, Zhangjiakou Zone, Beijing Olympic &amp; Paralympic Winter Games</span></li><li><span>Academic</span><span>Graduate First-Class Academic Scholarship, Yanshan University (twice)</span></li></ul>
+</section>
+
+        </main>
+
+  <section class="mountain-footer" aria-label="Footer landscape">
+    <div class="mountain-stage">
+      <picture id="random-mountain-picture"><img class="mountain-img" src="images/experience/background-1440.webp" alt="" loading="lazy" decoding="async"></picture>
+      <div class="mountain-fallback" style="display:none;"></div>
+      <div class="mountain-content">
+        <h2>Keep Exploring</h2>
+        <p class="mountain-sub">Do what matters, even when it's hard.</p>
+        <div class="mountain-actions">
+          <a href="mailto:mhzhang60@gmail.com" class="mountain-cta">
+            <svg viewbox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+            <span>Get in Touch</span>
+          </a>
+          <a href="https://destroy.spritefusion.com/?from=badge&amp;url=https%3A%2F%2Fming-haozhang.github.io%2F" class="mountain-cta" target="_blank" rel="noopener noreferrer">
+            <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 14a1 1 0 0 1-.78-1.63l9-11a.5.5 0 0 1 .87.43l-1.69 6.19A1 1 0 0 0 12.36 9H20a1 1 0 0 1 .78 1.63l-9 11a.5.5 0 0 1-.87-.43l1.69-6.19A1 1 0 0 0 11.64 14Z"></path>
+            </svg>
+            <span>Destroy this website</span>
+          </a>
+        </div>
+        <p class="mountain-footnote"><span>Minghao Zhang | 张明昊</span><span class="mountain-updated">Last updated: December 23, 2026.</span><span class="mountain-template">Template by <a href="https://github.com/w-r-s/w-r-s.github.io">Rongsheng Wang</a>, adapted with permission from its README.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <button id="backToTop" onclick="scrollToTop()" title="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <div id="toast" class="toast-message">✅复制完成</div>
+
+
+  <style>
+    #pdfModal {
+      display:none;
+      position:fixed;
+      top:0;left:0;
+      width:100%;height:100%;
+      z-index:9999;
+      backdrop-filter:blur(14px);
+      -webkit-backdrop-filter:blur(14px);
+      background:rgba(0,0,0,0.45);
+      justify-content:center;
+      align-items:center;
+      opacity:0;
+      transition:opacity 0.25s ease;
+    }
+    #pdfModal.active { opacity:1; }
+    #pdfModal .pdf-container {
+      position:relative;
+      width:90%;
+      height:90%;
+      max-width:960px;
+      background:rgba(255,255,255,0.88);
+      border-radius:12px;
+      box-shadow:0 8px 32px rgba(0,0,0,0.3);
+      overflow:hidden;
+      transform:scale(0.95);
+      transition:transform 0.25s ease;
+    }
+    #pdfModal.active .pdf-container { transform:scale(1); }
+    #pdfModal .pdf-topbar {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      height:40px;
+      padding:0 14px;
+      background:rgba(0,0,0,0.06);
+      border-bottom:1px solid rgba(0,0,0,0.08);
+      font-size:13px;
+      color:#444;
+      user-select:none;
+    }
+    #pdfModal .pdf-topbar span {
+      overflow:hidden;
+      text-overflow:ellipsis;
+      white-space:nowrap;
+      max-width:calc(100% - 50px);
+    }
+    #pdfModal .pdf-close-btn {
+      background:none;
+      border:none;
+      font-size:22px;
+      color:#666;
+      cursor:pointer;
+      width:32px;height:32px;
+      border-radius:6px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      transition:background 0.15s, color 0.15s;
+      flex-shrink:0;
+    }
+    #pdfModal .pdf-close-btn:hover {
+      background:rgba(0,0,0,0.1);
+      color:#222;
+    }
+    #pdfModal .pdf-topbar {background:var(--surface);color:var(--ink);gap:12px}
+    #pdfModal .pdf-topbar span {flex:1}
+    #pdfModal .pdf-topbar a {font-size:13px;color:var(--link);white-space:nowrap}
+    #cvPages {height:calc(100% - 41px);overflow:auto;overscroll-behavior:contain;background:#ddd}
+    #cvPages img {display:block;width:100%;height:auto;background:white}
+    #cvPages img + img {margin-top:8px}
+    #pdfModal iframe {
+      width:100%;
+      height:calc(100% - 40px);
+      border:none;
+    }
+    @media (max-width:600px) {
+      #pdfModal .pdf-container {
+        width:98%;
+        height:95%;
+        border-radius:8px;
+      }
+    }
+  </style>
+
+  <script>
+    // Back to Top
+    (function() {
+      var btn = document.getElementById('backToTop');
+      var sectionNav = document.querySelector('.section-drip-nav');
+      var footer = document.querySelector('.mountain-footer');
+
+      function updateSectionNav() {
+        if (!sectionNav || !footer) return;
+        var footerTop = footer.getBoundingClientRect().top;
+        var navBottom = sectionNav.getBoundingClientRect().bottom;
+        sectionNav.classList.toggle('is-footer-visible', footerTop < navBottom + 28);
+      }
+
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 300) {
+          btn.classList.add('visible');
+        } else {
+          btn.classList.remove('visible');
+        }
+        updateSectionNav();
+      });
+      window.addEventListener('resize', updateSectionNav);
+      updateSectionNav();
+    })();
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+  <script src="assets/academic-glass.js?v=20261218-1"></script>
+</body>
+</html>

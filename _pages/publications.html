@@ -4,7 +4,5 @@ title: "Research & Publications"
 permalink: /publications/
 author_profile: false
 ---
-<p class="muted">Longitudinal brain MRI generation, generative modeling, and counterfactual medical image synthesis.</p>
 <p>Both manuscripts below are currently under review.</p>
-<h2 class="sr-only">Manuscripts</h2>
-{% include research-list.html %}
+{% for paper in site.publications reversed %}<section><h2><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h2><p>{{ paper.authors }}</p><p><i>{{ paper.venue }}</i></p><p>{{ paper.excerpt | strip_html }}</p><p><a href="{{ paper.url | relative_url }}">Read overview ↗</a></p></section>{% endfor %}

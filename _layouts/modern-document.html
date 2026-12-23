@@ -1,5 +1,4 @@
 ---
 layout: modern
 ---
-<header class="document-header"><a class="back-link" href="{{ '/' | relative_url }}">← Back to home</a><p class="eyebrow">{% if page.collection == 'publications' %}RESEARCH NOTE{% else %}MINGHAO ZHANG{% endif %}</p><h1>{{ page.title }}</h1>{% if page.venue %}<p class="document-venue">{{ page.venue }}</p>{% endif %}</header>
-<article class="document-content">{{ content }}</article>
+<a class="back-link" href="{{ '/' | relative_url }}">← Back to home</a><h1>{{ page.title }}</h1>{% if page.venue %}<p>{{ page.venue }}</p>{% endif %}<article class="document-content">{{ content }}</article>

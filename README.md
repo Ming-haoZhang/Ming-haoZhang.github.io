@@ -101,17 +101,27 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 </div>
 
 
-## Personal academic homepage
+## Cloned academic homepage
 
-This version references the clean academic layout of [Rongsheng Wang's homepage](https://w-r-s.github.io/): a portrait and introduction, floating capsule navigation, publication rows, experience, public projects, service, and awards. Layout code and graphics are original; personal content comes from this repository. No publication images, text, or personal assets were copied from the reference site.
+The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io), using the original HTML, stylesheet, animated ASCII ocean, glass navigation, Möbius logo, project list, paper filters, figure viewer, bilingual introduction, and footer landscape. See [TEMPLATE_SOURCE.md](TEMPLATE_SOURCE.md) for the pinned upstream version and reuse permission.
 
-- Homepage and updates: `_pages/about.md`
-- Shared header, theme initialization, and footer: `_layouts/modern.html`
-- CV and publication detail layout: `_layouts/modern-document.html`
-- Shared publication list: `_includes/research-list.html`
-- Papers and author lists: `_publications/`
-- Public project links: `_data/projects.yml`
-- Styles: `assets/css/modern.css`
-- Theme switching, publication filters, and section navigation: `assets/js/academic.js`
+- Homepage: `index.html` (static HTML, copied unchanged by Jekyll)
+- Original styles: `stylesheet.css`, `assets/academic-glass.css`
+- Original interactions: `assets/academic-glass.js`, `assets/ascii-ocean.js`
+- Public project star snapshot: `assets/project_stars.json`
+- Existing CV and manuscript records: `_pages/cv.md`, `_publications/`
+- `/about/` is a separate page to avoid competing with the static root index.
 
-Body text is 18px with 14px or larger supporting text. The Outfit variable webfont is hosted locally, with system-font fallbacks and its SIL OFL license included in `assets/fonts/OFL-Outfit.txt`. Dark mode follows the system until a visitor saves a preference. Content and links work without JavaScript; enhanced controls appear when the script loads. Thumbnails are decorative illustrations, not experimental results. Both manuscripts remain explicitly labeled under review. Build with the existing `bundle exec jekyll serve` workflow or GitHub Pages.
+To update content, edit the matching section in `index.html`, including the bilingual introduction and copyable biography. Both manuscripts remain under review. The project list includes only public repositories. A lightweight static server previews the root homepage; GitHub Pages also builds the existing CV and manuscript routes.
+## Cloned academic homepage
+
+The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io), using the original HTML, stylesheet, animated ASCII ocean, glass navigation, Möbius logo, project list, paper filters, figure viewer, bilingual introduction, and footer landscape. See [TEMPLATE_SOURCE.md](TEMPLATE_SOURCE.md) for the pinned upstream version and reuse permission.
+
+- Homepage: `index.html` (static HTML, copied unchanged by Jekyll)
+- Original styles: `stylesheet.css`, `assets/academic-glass.css`
+- Original interactions: `assets/academic-glass.js`, `assets/ascii-ocean.js`
+- Public project star snapshot: `assets/project_stars.json`
+- Existing CV and manuscript records: `_pages/cv.md`, `_publications/`
+- `/about/` is a separate page to avoid competing with the static root index.
+
+To update content, edit the matching section in `index.html`, including the bilingual introduction and copyable biography. Both manuscripts remain under review. The project list includes only public repositories. A lightweight static server previews the root homepage; GitHub Pages also builds the existing CV and manuscript routes.

@@ -1,31 +1,3 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% include seo.html %}
-  <meta name="theme-color" content="#ffffff">
-  <link rel="icon" type="image/svg+xml" href="{{ '/images/monogram.svg' | relative_url }}">
-  <link rel="preload" href="{{ '/assets/fonts/outfit-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem('mhz-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
-  <link rel="stylesheet" href="{{ '/assets/css/modern.css' | relative_url }}">
-  <script src="{{ '/assets/js/academic.js' | relative_url }}" defer></script>
-</head>
-<body class="modern-site{% if page.permalink == '/' %} is-home{% endif %}">
-  {% include academic-icons.svg %}
-  <div class="ambient" aria-hidden="true"></div>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Minghao Zhang home">MZ<span>.</span></a>
-    <nav class="header-nav" aria-label="Main navigation">
-      <a data-section="about" href="{{ '/' | relative_url }}#about"{% if page.permalink == '/' %} aria-current="location"{% endif %}>About</a>
-      <a data-section="publications" href="{{ '/' | relative_url }}#publications"{% if page.collection == 'publications' or page.permalink == '/publications/' %} aria-current="page"{% endif %}>Research</a>
-      <a data-section="experience" href="{{ '/' | relative_url }}#experience"{% if page.permalink == '/cv/' %} aria-current="page"{% endif %}>Experience</a>
-      <a data-section="projects-heading" href="{{ '/' | relative_url }}#projects-heading">Projects</a>
-    </nav>
-    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" hidden><svg class="icon theme-moon" aria-hidden="true"><use href="#icon-moon"></use></svg><svg class="icon theme-sun" aria-hidden="true"><use href="#icon-sun"></use></svg></button>
-  </div></header>
-  <main id="main" class="site-main container">{{ content }}</main>
-  <footer class="site-footer container"><span>Minghao Zhang <span class="footer-separator">/</span> 张明昊</span><span>Updated {{ site.time | date: '%B %Y' }}</span><a href="#main">Back to top ↑</a></footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">{% include seo.html %}<link rel="icon" type="image/svg+xml" href="{{ '/images/icon/mobius.svg' | relative_url }}"><link rel="preload" href="{{ '/assets/fonts/outfit-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{{ '/stylesheet.css' | relative_url }}"><link rel="stylesheet" href="{{ '/assets/academic-glass.css' | relative_url }}"><script>try{document.documentElement.dataset.theme=localStorage.getItem('mhz-original-theme')||'light'}catch(_){}</script><style>.detail-page h1{font-size:36px;font-weight:500;line-height:1.25;letter-spacing:-.035em}.detail-page h2{font-size:27px;margin-top:32px}.detail-page h3{font-size:20px}.detail-page p,.detail-page li{font-size:16px;line-height:1.8}.detail-page li{margin-bottom:9px}.detail-page .back-link{display:inline-block;margin-bottom:25px}.detail-page{padding-bottom:55px}.glass-nav a[aria-current]{background:var(--highlight);border-radius:30px}.detail-footer{max-width:800px;margin:30px auto;padding:24px 0;border-top:1px solid var(--line);color:var(--secondary);font-size:13px}</style></head>
+<body><header class="glass-header"><a class="glass-monogram" href="{{ '/' | relative_url }}" aria-label="Minghao Zhang home"><img src="{{ '/images/icon/mobius.svg' | relative_url }}" width="44" height="44" alt=""></a><nav class="glass-nav" aria-label="Main navigation"><a href="{{ '/' | relative_url }}#about">About</a><a href="{{ '/' | relative_url }}#research-heading"{% if page.collection == 'publications' or page.permalink == '/publications/' %} aria-current="page"{% endif %}>Research</a><a href="{{ '/' | relative_url }}#experience"{% if page.permalink == '/cv/' %} aria-current="page"{% endif %}>Experience</a><a href="{{ '/' | relative_url }}#projects-heading">Projects</a></nav><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></svg></button></header><main id="academic-content" class="detail-page">{{ content }}</main><footer class="detail-footer">Minghao Zhang | 张明昊 · <a href="{{ '/' | relative_url }}">Home</a> · Template: <a href="https://github.com/w-r-s/w-r-s.github.io">Rongsheng Wang</a></footer><script>(()=>{const root=document.documentElement,button=document.querySelector('.theme-toggle');function label(){const dark=root.dataset.theme==='dark';button.setAttribute('aria-pressed',String(dark));button.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme')}label();button.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('mhz-original-theme',root.dataset.theme)}catch(_){}label()}})();</script></body></html>
