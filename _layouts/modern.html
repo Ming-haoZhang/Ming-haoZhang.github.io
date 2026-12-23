@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <meta name="theme-color" content="#071c39">
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/monogram.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/modern.css' | relative_url }}">
+</head>
+<body class="modern-site{% if page.permalink == '/' %} is-home{% endif %}">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="Minghao Zhang home"><span class="brand-mark" aria-hidden="true">M<span>.</span></span><span class="brand-name">Minghao Zhang<span>张明昊</span></span></a>
+      <nav aria-label="Main navigation"><a href="{{ '/' | relative_url }}"{% if page.permalink == '/' %} aria-current="page"{% endif %}>Home</a><a href="{{ '/publications/' | relative_url }}"{% if page.permalink == '/publications/' %} aria-current="page"{% endif %}>Research</a><a href="{{ '/cv/' | relative_url }}"{% if page.permalink == '/cv/' %} aria-current="page"{% endif %}>Experience</a><a class="nav-contact" href="mailto:{{ site.author.email }}">Get in touch <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark" aria-hidden="true">M<span>.</span></span><span class="brand-name">Minghao Zhang<span>Research. Explore. Advance.</span></span></a><div class="footer-links"><a href="https://github.com/{{ site.author.github }}">GitHub ↗</a><a href="{{ site.author.orcid }}">ORCID ↗</a><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn ↗</a></div></div>
+    <div class="container footer-bottom"><span>© {{ site.time | date: '%Y' }} {{ site.author.name }}. All rights reserved.</span><span>Yanshan University · Qinhuangdao, China</span><a href="#main">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

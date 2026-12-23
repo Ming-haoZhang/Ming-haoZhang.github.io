@@ -1,5 +1,5 @@
 ---
-layout: pixel-document
+layout: modern-document
 title: "CV"
 permalink: /cv/
 author_profile: false
@@ -30,9 +30,11 @@ Academic Experience
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+<ul class="cv-publications">
+{% for paper in site.publications reversed %}
+  <li><h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3><p>{{ paper.citation }}</p></li>
+{% endfor %}
+</ul>
 
 Teaching & Public Service
 ======

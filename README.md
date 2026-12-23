@@ -101,15 +101,15 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 </div>
 
 
-## Personal pixel garden theme
+## Modern academic homepage
 
-The homepage, research list, publication details, and CV use an original responsive pixel garden design inspired by the pixel styling of [NES.css](https://nostalgic-css.github.io/NES.css/) and [Pixel Portfolio](https://github.com/bearlike/Pixel-Portfolio-Webite). No template code or artwork was copied. The existing Academic Pages engine and content collections remain in place.
+A spacious corporate-inspired design, referencing the broad visual sections of [Tencent](https://www.tencent.com/zh-cn/) and [Alibaba Group](https://www.alibabagroup.com/). All artwork and layout code are original. The site uses the existing Jekyll/Academic Pages engine and content collections.
 
 - Homepage: `_pages/about.md`
-- Shared navigation and footer: `_layouts/pixel.html`
-- Research and CV layout: `_layouts/pixel-document.html`
-- Palette, typography, responsive and print styles: `assets/css/pixel.css`
-- Original pixel illustration: `_includes/pixel-landscape.svg`
-- Papers: `_publications/`; update the manuscript status labels on the homepage and research page when review status changes.
+- Navigation and footer: `_layouts/modern.html`
+- Research and CV layout: `_layouts/modern-document.html`
+- Typography, colors, responsive and print styles: `assets/css/modern.css`
+- Original decorative flow-field illustration: `images/research-flow.svg` (conceptual artwork, not research data)
+- Papers: `_publications/`; update review-status labels in the homepage and research list as manuscripts progress.
 
-Pixelify Sans, DM Sans, and DM Mono load from Google Fonts with local fallback fonts. The theme requires no additional JavaScript or build dependencies. Build locally with the existing `bundle exec jekyll serve` workflow, or let GitHub Pages build the repository.
+The theme uses system fonts, requires no additional JavaScript, and does not depend on external font services. Main text is 18–20px; metadata remains at least 14px. Build locally with `bundle exec jekyll serve`, or use GitHub Pages.

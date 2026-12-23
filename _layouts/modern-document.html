@@ -1,0 +1,5 @@
+---
+layout: modern
+---
+<div class="document-banner"><div class="container"><a class="back-link" href="{{ '/' | relative_url }}">← Back to home</a><p class="eyebrow">MINGHAO ZHANG / {% if page.collection == 'publications' %}RESEARCH{% else %}{{ page.title | upcase }}{% endif %}</p><h1>{{ page.title }}</h1>{% if page.venue %}<p class="document-venue">{{ page.venue }}</p>{% endif %}</div></div>
+<article class="document-content container">{{ content }}</article>

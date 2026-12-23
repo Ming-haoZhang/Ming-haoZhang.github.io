@@ -1,5 +1,5 @@
 ---
-layout: pixel-document
+layout: modern-document
 title: "Evolution-Guided Conditional Flow Matching for Longitudinal Brain 3D MRI Generation"
 collection: publications
 category: manuscripts
