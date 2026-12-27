@@ -303,6 +303,7 @@
 // The introduction runs only after a visitor opens it.
 (() => {
   const story = document.querySelector('#intro-story');
+  if (!story || !document.querySelector('#intro-play')) return;
   const slides = [...story.querySelectorAll('.intro-scenes > section')];
   const durations = slides.map(slide => Number(slide.dataset.seconds || 5) * 1000);
   const track = story.querySelector('.intro-track');

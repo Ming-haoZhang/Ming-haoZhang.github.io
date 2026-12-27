@@ -103,7 +103,7 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 
 ## Cloned academic homepage
 
-The site directly adapts [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io). The original layout, glass navigation, Möbius mark, introduction, research filters, paper viewer, and footer are retained. See `TEMPLATE_SOURCE.md` for the pinned upstream commit and reuse permission.
+The site directly adapts [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io). The original layout, glass navigation, Möbius mark, research filters, paper viewer, and footer are retained. See `TEMPLATE_SOURCE.md` for the pinned upstream commit and reuse permission.
 
 - Main page: `index.html`
 - Original styles, with portrait composition and background selectors: `stylesheet.css`, `assets/academic-glass.css`
@@ -117,3 +117,5 @@ The site directly adapts [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.
 The background is a dense horizontal ocean made entirely of mathematical formulas. Repeated equations form one continuous, periodic sea across the viewport and flow from left to right in a single shared coordinate system. A soft opacity veil behind the reading column keeps the text legible without splitting the sea. Equations are rasterized only on resize or theme changes; a compositor animation moves the cached strip, with no per-frame canvas work for the water. Background raster resolution is capped at one pixel per CSS pixel. Fish sprites are cached too, and their animation loop runs only while a fish is present. Clicking the water makes a small formula-built fish leap from the local wave surface and land back in it; splashes are mathematical expressions too. Diffusion, flow matching, probability, stochastic processes, statistics, calculus, linear algebra, and matrix analysis are included. The ocean pauses for hidden pages or open dialogs. Reduced-motion mode stays still and responds to a water click with a briefly displayed static formula fish.
 
 The original portrait, university emblem, and both research figures are preserved unchanged. Only CSS controls the visible photo composition. Both manuscripts remain labeled under review.
+
+The portrait CV link and Meet me introduction entry have been removed at the owner’s request.
