@@ -17,11 +17,18 @@ Education
   * GPA: 80.9/100
   * Dissertation: *COVID-19 Detection Based on Cough Sound Feature Extraction*
 
+Industry Experience
+======
+* **AI Medical Imaging Algorithm Intern (CV / Medical Imaging)**, [Canon Medical Systems (China)](https://www.canon-medical.com.cn/) — Jul. 2026 to Oct. 2026
+  * Worked on automated preprocessing and cleaning of medical imaging data, including CT and MRI.
+  * Contributed to radiomics analysis for clinical imaging needs.
+  * Supported the development and optimization of medical imaging models, with a focus on robustness and accuracy on real-world clinical data.
+
 Academic Experience
 ======
 * **[AI Intelligent Monitoring and Clinical Data Laboratory](https://cec.ysu.edu.cn/yjy/info/1014/1104.htm)**, [Health-care Industrial Technology Research Institute](https://cec.ysu.edu.cn/yjy/index.htm) — Sep. 2024 to Present
   * Conduct research on longitudinal 3D brain MRI generation, counterfactual medical image synthesis, and generative modeling for Alzheimer's disease progression.
-  * Developed **EvoFlow**, an evolution-guided conditional flow matching framework for identity-preserving future brain MRI prediction, as the student first author.
+  * Developed **EvoFlow**, an evolution-guided conditional flow matching framework for identity-preserving future brain MRI prediction, as the student first author; submitted to *IEEE Transactions on Image Processing* in May 2026 and currently under review.
   * Contributed as a student second author to a *Medical Image Analysis* submission on counterfactual intervention of 3D MRI for longitudinal phenotype generation in Alzheimer's disease, which models clinically meaningful biomarker interventions through SCM-guided diffeomorphic deformation and longitudinal generation.
   * Modeled inter-visit anatomical evolution as low-energy residual fields guided by historical image differences, ROI trajectories, and clinical priors.
   * Evaluated longitudinal T1-weighted MRI cohorts including ADNI using image-fidelity metrics, regional volumetric consistency, temporal prediction performance, and ablation studies.

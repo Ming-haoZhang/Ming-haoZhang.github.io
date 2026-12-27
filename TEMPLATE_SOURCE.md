@@ -21,3 +21,5 @@ This homepage benefits from many projects and tools, including but not limited t
 - Audio-Interaction: https://xzf-thu.github.io/Audio-Interaction/
 
 > If you like it💓, feel free to steal this template.
+
+The Canon Medical Systems (China) wordmark is used to identify the owner’s internship employer and links to its official website. Source: https://www.canon-medical.com.cn/storage/topic/20260717/b02ed4766ed61dc82b55a253cf5ee777.png (official site footer). Trademark remains with its owner.

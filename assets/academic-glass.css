@@ -755,3 +755,11 @@ body {isolation:isolate}
 .portrait-frame > img {object-position:50% 78%}
 #intro-story .work-scene:first-child img {object-fit:cover;object-position:50% 78%;border-radius:50%}
 #project-list small img {object-position:50% 78%}
+
+/* Keep the official wide company wordmark readable in both themes. */
+#experience .canon-experience {grid-template-columns:88px minmax(0,1fr)}
+#experience .canon-experience .experience-logo {width:88px;height:60px;padding:6px;box-sizing:border-box;border-radius:6px;background:#fff}
+@media(max-width:640px) {
+  #experience .canon-experience {grid-template-columns:64px minmax(0,1fr);gap:14px}
+  #experience .canon-experience .experience-logo {width:64px;height:48px;padding:4px}
+}
