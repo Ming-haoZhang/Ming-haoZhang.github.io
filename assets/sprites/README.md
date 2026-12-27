@@ -2,7 +2,7 @@
 
 - File: `jinx-jump.png` (2172 × 724, RGBA, six equal horizontal frames).
 - Generated with the built-in `image_gen` tool on 2026-12-23.
-- The current background uses `assets/jinx-watermark.js`: only the standing pose is sampled into a large fixed pale-blue ASCII silhouette in the lower-left corner. The generated source PNG is preserved intact.
+- Archived asset. The current site uses `assets/math-ocean.js`; this Jinx sheet and its earlier renderers are no longer loaded. The generated source PNG and original prompt are retained for provenance.
 - The source contains six poses from the earlier animation. The current site does not animate, jump, float, or cycle through them. Rendering occurs only on load, resize, and theme changes.
 - Jinx is the user-requested fictional character from League of Legends / Arcane. The generated asset is fan art and is not an official Riot asset.
 
