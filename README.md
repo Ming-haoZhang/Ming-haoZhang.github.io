@@ -103,11 +103,11 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 
 ## Cloned academic homepage
 
-The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io), using the original HTML, stylesheet, pixel Jinx jumps, glass navigation, Möbius logo, project list, paper filters, figure viewer, bilingual introduction, and footer landscape. See [TEMPLATE_SOURCE.md](TEMPLATE_SOURCE.md) for the pinned upstream version and reuse permission.
+The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io), using the original HTML, stylesheet, a fixed ASCII-style Jinx watermark, glass navigation, Möbius logo, project list, paper filters, figure viewer, bilingual introduction, and footer landscape. See [TEMPLATE_SOURCE.md](TEMPLATE_SOURCE.md) for the pinned upstream version and reuse permission.
 
 - Homepage: `index.html` (static HTML, copied unchanged by Jekyll)
 - Original styles: `stylesheet.css`, `assets/academic-glass.css`
-- Interactions (upstream UI and the new background): `assets/academic-glass.js`, `assets/jinx-jump.js`
+- Interactions (upstream UI and the new background): `assets/academic-glass.js`, `assets/jinx-watermark.js`
 - Public project star snapshot: `assets/project_stars.json`
 - Existing CV and manuscript records: `_pages/cv.md`, `_publications/`
 - `/about/` is a separate page to avoid competing with the static root index.
@@ -115,11 +115,11 @@ The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://
 To update content, edit the matching section in `index.html`, including the bilingual introduction and copyable biography. Both manuscripts remain under review. The project list includes only public repositories. A lightweight static server previews the root homepage; GitHub Pages also builds the existing CV and manuscript routes.
 ## Cloned academic homepage
 
-The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io), using the original HTML, stylesheet, pixel Jinx jumps, glass navigation, Möbius logo, project list, paper filters, figure viewer, bilingual introduction, and footer landscape. See [TEMPLATE_SOURCE.md](TEMPLATE_SOURCE.md) for the pinned upstream version and reuse permission.
+The main homepage is now a direct adaptation of [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.github.io), using the original HTML, stylesheet, a fixed ASCII-style Jinx watermark, glass navigation, Möbius logo, project list, paper filters, figure viewer, bilingual introduction, and footer landscape. See [TEMPLATE_SOURCE.md](TEMPLATE_SOURCE.md) for the pinned upstream version and reuse permission.
 
 - Homepage: `index.html` (static HTML, copied unchanged by Jekyll)
 - Original styles: `stylesheet.css`, `assets/academic-glass.css`
-- Interactions (upstream UI and the new background): `assets/academic-glass.js`, `assets/jinx-jump.js`
+- Interactions (upstream UI and the new background): `assets/academic-glass.js`, `assets/jinx-watermark.js`
 - Public project star snapshot: `assets/project_stars.json`
 - Existing CV and manuscript records: `_pages/cv.md`, `_publications/`
 - `/about/` is a separate page to avoid competing with the static root index.
@@ -129,6 +129,6 @@ To update content, edit the matching section in `index.html`, including the bili
 
 ### Background character and paper figures
 
-The background character uses `assets/sprites/jinx-jump.png`, generated with the built-in image tool; prompt and frame details are in `assets/sprites/README.md`. `assets/jinx-jump.js` handles anticipation, a parabolic jump between the margins, and landing, with no swimming or flowing distortion. The original background layout is retained.
+The background character uses `assets/sprites/jinx-jump.png`, generated with the built-in image tool; prompt and frame details are in `assets/sprites/README.md`. `assets/jinx-watermark.js` samples the standing pose into the original whale’s pale-blue monochrome character texture. The large silhouette is fixed in the lower-left viewport, fades where it reaches the content, and has no animation loop or jumping.
 
 The two user-supplied figures are preserved unchanged as `images/paper/evoflow-framework.png` and `images/paper/counterfactual-framework.png`; clicking each thumbnail opens its original-resolution figure.
