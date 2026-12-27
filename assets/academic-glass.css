@@ -747,7 +747,9 @@ html:has(#news-archive[open]) {overflow: hidden}
 /* Keep the decorative water behind links, selections and dialogs. */
 body {isolation:isolate}
 #math-ocean {position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
-@media print, (forced-colors: active) {#math-ocean {display:none}}
+#formula-water {position:fixed;left:0;width:100%;overflow:hidden;z-index:-1;pointer-events:none;contain:strict}
+.formula-water-strip {position:absolute;top:0;left:0;max-width:none;will-change:transform}
+@media print, (forced-colors: active) {#math-ocean,#formula-water {display:none}}
 
 /* Composition of the user-supplied portrait; keep the source photo unchanged. */
 .portrait-frame > img {object-position:50% 78%}
