@@ -39,8 +39,8 @@
     ['matrix-analysis', 'ρ(A) ≤ ‖A‖₂', 'ρ(A) ≤ ‖A‖₂'],
     ['matrix-analysis', 'x(t) = exp(tA)x(0)', 'x(t) = exp(tA)x(0)']
   ];
-  const symbols = ['∇', '∂', '∫', 'Σ', 'λ', 'α', 'β', 'θ', '𝔼', 'π', 'Ω'];
   const font = '"Cambria Math", "STIX Two Math", Cambria, "Times New Roman", serif';
+  const terms = ['x²', '∇f', '∂x', '𝔼[X]', 'Σpᵢ', 'λI', 'Aᵀ', 'dx', '∫f', 'σ²', 'p(x)', 'dt'];
   const clamp = (value, low, high) => Math.max(low, Math.min(high, value));
   const random = seed => {
     const value = Math.sin(seed * 127.1 + 311.7) * 43758.5453;
@@ -48,6 +48,20 @@
   };
   const mod = (value, period) => ((value % period) + period) % period;
   let width = 0, height = 0, fields = [], time = 0, last = 0, frame = 0;
+  let fish = [], leapCount = 0;
+
+  function wave(field, x, depth = 0) {
+    const wavelength = Math.max(320, field.width * 1.15);
+    const k = Math.PI * 2 / wavelength;
+    const amplitude = field.amplitude * Math.max(.48, 1 - depth * .015);
+    const phase = k * x - time * .38 + field.side * 1.8 + depth * .065;
+    return amplitude * Math.sin(phase)
+      + amplitude * .23 * Math.sin(phase * .47 + time * .13);
+  }
+
+  function surface(field, x) {
+    return field.seaLevel + wave(field, x - field.left);
+  }
 
   function resize() {
     width = canvas.clientWidth;
@@ -62,92 +76,159 @@
     const rightStart = compact ? width * .71 : Math.min(width, (content?.right ?? (width + 800) / 2) + 24);
     fields = [{ left: 0, width: leftWidth, side: 0 },
       { left: rightStart, width: width - rightStart, side: 1 }].map(field => {
-      const lanes = field.width > 580 ? 2 : 1;
-      const rows = Math.max(6, Math.ceil(height / (compact ? 125 : 103)));
-      const items = [];
-      for (let lane = 0; lane < lanes; lane++) for (let row = 0; row < rows; row++) {
-        const seed = row + lane * 47 + field.side * 139;
-        const formula = formulas[(row * 5 + lane * 11 + field.side * 7) % formulas.length];
-        items.push({ formula, lane, row, seed, depth: random(seed + 4),
-          speed: 4 + random(seed + 8) * 7, phase: random(seed + 13) * Math.PI * 2 });
+      const seaLevel = height * (compact ? .65 : .52);
+      const gap = compact ? 19 : 22;
+      const rows = Math.ceil((height - seaLevel) / gap) + 4;
+      const lines = [];
+      for (let row = 0; row < rows; row++) {
+        const size = compact ? 10 + random(row + field.side * 23) * 1.5 : 12 + random(row + field.side * 23) * 3;
+        pen.font = 'italic ' + size + 'px ' + font;
+        const segments = [];
+        let length = 0, index = 0;
+        const period = Math.max(1200, field.width * 2 + 400);
+        while (length < period) {
+          const formula = formulas[(row * 7 + index * 5 + field.side * 11) % formulas.length];
+          const label = formula[field.width < 360 ? 2 : 1];
+          const textWidth = pen.measureText(label).width;
+          segments.push({ text: label, width: textWidth, advance: textWidth + 9 });
+          length += textWidth + 9;
+          index++;
+        }
+        lines.push({ row, size, y: seaLevel + row * gap, segments, length,
+          speed: (field.side ? -1 : 1) * (14 + random(row + 91) * 10),
+          offset: random(row + field.side * 71) * length });
       }
-      return { ...field, compact, lanes, rows, items };
+      return { ...field, compact, seaLevel, amplitude: compact ? 13 : clamp(height * .028, 22, 36), lines };
     });
-    canvas.dataset.renderMode = 'formula-ocean';
-    canvas.dataset.formulaCount = String(fields.reduce((sum, field) => sum + field.items.length, 0));
+    fish = [];
+    canvas.dataset.renderMode = 'horizontal-formula-ocean';
+    canvas.dataset.flowDirection = 'horizontal';
+    canvas.dataset.composition = 'formulas-only';
     canvas.dataset.topics = [...new Set(formulas.map(item => item[0]))].join(',');
-    canvas.dataset.fieldBounds = JSON.stringify(fields.map(field => ({ left: Math.round(field.left), width: Math.round(field.width) })));
+    canvas.dataset.fieldBounds = JSON.stringify(fields.map(field => ({ left: Math.round(field.left), width: Math.round(field.width), seaLevel: Math.round(field.seaLevel) })));
+    canvas.dataset.fishCount = '0';
     draw();
   }
 
-  function drawField(field, dark) {
-    if (field.width <= 0) return;
-    const { left, width: extent, compact, lanes, rows, side } = field;
-    pen.save();
-    pen.beginPath();
-    pen.rect(left, 0, extent, height);
-    pen.clip();
+  function drawWater(field, dark) {
     pen.fillStyle = dark ? '#89d5ff' : '#216589';
-
-    // Sparse mathematical symbols trace gently bending currents, like sea foam.
-    const strands = compact ? 2 : Math.min(5, Math.max(2, Math.floor(extent / 120)));
-    for (let strand = 0; strand < strands; strand++) {
-      const phase = strand * 1.9 + side * 2.4;
-      for (let row = 0; row < Math.ceil(height / 22) + 5; row++) {
-        const y = mod(row * 22 + time * (side ? 3 : -3) + phase * 17, height + 80) - 40;
-        const x = left + extent * (.14 + .72 * (strand + .5) / strands)
-          + Math.sin(y / height * 5.6 + time * .10 + phase) * Math.min(40, extent * .10);
-        pen.globalAlpha = compact ? .035 : .065;
-        if (row % 6 === 0) {
-          pen.font = 'italic ' + (compact ? 10 : 12) + 'px ' + font;
-          pen.fillText(symbols[(row + strand * 3 + side * 5) % symbols.length], x, y);
-        } else {
-          pen.fillRect(Math.round(x), Math.round(y), 1, 1);
-        }
-      }
-    }
-
-    for (const item of field.items) {
-      const laneWidth = extent / lanes;
-      const pad = 72;
-      const period = height + pad * 2;
-      const direction = side ? 1 : -1;
-      const y = mod((item.row + .5) / rows * period + item.lane * 43
-        + direction * time * item.speed, period) - pad;
-      const center = left + laneWidth * (item.lane + .5);
-      const x = center + Math.sin(y / height * 5.1 + time * .12 + item.phase)
-        * Math.min(30, laneWidth * .08);
-      let size = compact ? 11 + item.depth * 2 : 15 + item.depth * 7;
-      let text = item.formula[laneWidth < 340 ? 2 : 1];
-      pen.font = 'italic ' + size + 'px ' + font;
-      const maxWidth = Math.max(70, laneWidth - (compact ? 7 : 30));
-      const measured = pen.measureText(text).width;
-      if (measured > maxWidth) size *= maxWidth / measured;
-      size = Math.max(compact ? 8.5 : 11, size);
-      pen.font = 'italic ' + size + 'px ' + font;
-      const fade = clamp(Math.min(y + 30, height + 30 - y) / 90, 0, 1);
-      pen.globalAlpha = (compact ? .055 : .115 + item.depth * .10) * fade;
-      pen.save();
-      pen.translate(x, y);
-      pen.rotate(Math.sin(time * .10 + item.phase) * .055);
+    let visible = 0;
+    for (const line of field.lines) {
+      pen.font = 'italic ' + line.size + 'px ' + font;
       pen.textAlign = 'center';
       pen.textBaseline = 'middle';
-      pen.fillText(text, 0, 0, maxWidth);
-      pen.restore();
+      const shift = mod(time * line.speed + line.offset, line.length);
+      let cursor = -shift, index = 0;
+      while (cursor < field.width + 280) {
+        const segment = line.segments[index % line.segments.length];
+        const x = cursor + segment.width / 2;
+        if (cursor + segment.width > -15 && cursor < field.width + 15) {
+          const y = line.y + wave(field, x, line.row);
+          if (y > -25 && y < height + 25) {
+            const slope = (wave(field, x + 2, line.row) - wave(field, x - 2, line.row)) / 4;
+            pen.globalAlpha = field.compact ? .070 : (.17 + random(line.row + field.side * 17) * .09)
+              * (line.row < 2 ? 1 : .78);
+            pen.save();
+            pen.translate(field.left + x, y);
+            pen.rotate(clamp(Math.atan(slope), -.14, .14));
+            pen.fillText(segment.text, 0, 0);
+            pen.restore();
+            visible++;
+          }
+        }
+        cursor += segment.advance;
+        index++;
+      }
     }
+    return visible;
+  }
+
+  function insideFish(u, v, progress) {
+    const flex = u < -.45 ? Math.sin(progress * Math.PI * 9) * .08 * (-u - .45) : 0;
+    v -= flex;
+    const body = ((u - .08) / .68) ** 2 + (v / .36) ** 2 <= 1;
+    const tail = u >= -.98 && u < -.48 && Math.abs(v) <= (-u - .44) * 1.05;
+    const topFin = u > -.20 && u < .22 && v < -.22 && v > -.56 + Math.abs(u + .03) * .95;
+    const lowerFin = u > -.13 && u < .20 && v > .22 && v < .49 - Math.abs(u - .02) * .7;
+    return body || tail || topFin || lowerFin;
+  }
+
+  function spray(field, x, y, age, dark) {
+    if (age < 0 || age > .60) return;
+    const progress = age / .60;
+    pen.fillStyle = dark ? '#a8ddff' : '#216589';
+    pen.globalAlpha = (field.compact ? .22 : .44) * (1 - progress);
+    pen.font = 'italic 10px ' + font;
+    pen.textAlign = 'center';
+    for (let index = 0; index < 8; index++) {
+      const direction = index % 2 ? 1 : -1;
+      const px = x + direction * progress * (18 + index * 7);
+      const py = y - Math.sin(progress * Math.PI) * (14 + index * 4);
+      pen.fillText(terms[(index + 3) % terms.length], px, py);
+    }
+  }
+
+  function drawFish(item, dark) {
+    const age = item.static ? .80 : time - item.born;
+    const progress = clamp(age / item.duration, 0, 1);
+    const x = item.x + item.travel * progress;
+    const landingY = surface(item.field, item.x + item.travel);
+    const y = item.y + (landingY - item.y) * progress
+      - 4 * item.jump * progress * (1 - progress) + 10;
+    const tangent = clamp(Math.atan2(-4 * item.jump * (1 - 2 * progress), Math.abs(item.travel) + 80), -.62, .62);
+    const fade = progress < .82 ? 1 : Math.max(0, (1 - progress) / .18);
+    pen.save();
+    pen.translate(x, y);
+    pen.scale(item.direction, 1);
+    pen.rotate(tangent);
+    pen.fillStyle = dark ? '#a7ddff' : '#216589';
+    pen.globalAlpha = (item.field.compact ? .42 : .66) * fade;
+    pen.font = 'italic 8px ' + font;
+    pen.textAlign = 'center';
+    pen.textBaseline = 'middle';
+    let count = 0;
+    for (let row = 0; row <= 9; row++) {
+      const v = -.62 + row * .14;
+      for (let column = 0; column <= 13; column++) {
+        const u = -.98 + column * .14;
+        if (!insideFish(u, v, progress)) continue;
+        pen.fillText(terms[(row * 3 + column + item.seed) % terms.length], u * item.length / 2, v * item.length * .47);
+        count++;
+      }
+    }
+    // The eye is the mathematical constant zero, not a separate graphic.
+    pen.font = 'bold 11px ' + font;
+    pen.fillText('0', item.length * .27, -item.length * .045);
     pen.restore();
+    if (!item.static) {
+      spray(item.field, item.x, item.y, age, dark);
+      spray(item.field, item.x + item.travel, landingY, age - item.duration * .88, dark);
+    }
   }
 
   function draw() {
     pen.clearRect(0, 0, width, height);
     const dark = root.dataset.theme === 'dark';
-    fields.forEach(field => drawField(field, dark));
+    fish = fish.filter(item => item.static || time - item.born < item.duration + .45);
+    let count = 0;
+    for (const field of fields) {
+      if (field.width <= 0) continue;
+      pen.save();
+      pen.beginPath();
+      pen.rect(field.left, 0, field.width, height);
+      pen.clip();
+      count += drawWater(field, dark);
+      fish.filter(item => item.field === field).forEach(item => drawFish(item, dark));
+      pen.restore();
+    }
     pen.globalAlpha = 1;
+    if (canvas.dataset.formulaCount !== String(count)) canvas.dataset.formulaCount = String(count);
+    if (canvas.dataset.fishCount !== String(fish.length)) canvas.dataset.fishCount = String(fish.length);
   }
 
   function animate(now) {
     if (!last || now - last >= 1000 / 25) {
-      if (last) time += Math.min(.10, (now - last) / 1000);
+      if (last) time += (now - last) / 1000;
       last = now;
       draw();
     }
@@ -163,6 +244,26 @@
     if (!paused && !reduced.matches) frame = requestAnimationFrame(animate);
   }
 
+  addEventListener('pointerdown', event => {
+    if (event.button !== 0 || document.querySelector('dialog[open]') ||
+      event.target.closest('a,button,input,textarea,select,dialog,.profile,#academic-content,.glass-header,.mountain-footer')) return;
+    const field = fields.find(item => event.clientX >= item.left && event.clientX <= item.left + item.width);
+    if (!field || event.clientY < surface(field, event.clientX) - 18) return;
+    const length = clamp(field.width * .30, 90, 175);
+    const padding = Math.min(field.width * .30, length * .52 + 8);
+    const x = clamp(event.clientX, field.left + padding, field.left + field.width - padding);
+    const direction = x < field.left + field.width / 2 ? 1 : -1;
+    const end = clamp(x + direction * Math.min(190, field.width * .36),
+      field.left + padding, field.left + field.width - padding);
+    if (fish.length >= 4) fish.shift();
+    const item = { field, x, y: surface(field, x), direction, travel: end - x,
+      jump: clamp(height * .12, 74, 155), length, born: time, duration: 1.85,
+      seed: leapCount++, static: reduced.matches };
+    fish.push(item);
+    canvas.dataset.leaps = String(leapCount);
+    draw();
+    if (item.static) setTimeout(() => { fish = fish.filter(other => other !== item); draw(); }, 1000);
+  }, { passive: true });
   addEventListener('resize', resize);
   document.addEventListener('visibilitychange', play);
   reduced.addEventListener('change', play);

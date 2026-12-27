@@ -114,6 +114,6 @@ The site directly adapts [w-r-s/w-r-s.github.io](https://github.com/w-r-s/w-r-s.
 - User-supplied research figures: `images/paper/evoflow-framework.png`, `images/paper/counterfactual-framework.png`
 - CV and manuscript records: `_pages/cv.md`, `_publications/`
 
-The background has two pale-blue flowing fields of formulas, covering diffusion models, flow matching, probability, stochastic processes, statistics, calculus, linear algebra, and matrix analysis. On desktop, it is clipped to the side margins to keep the central reading area clear. It pauses for open dialogs and hidden pages; reduced-motion mode stays still. The previous Jinx backgrounds are no longer loaded.
+The background is a dense horizontal ocean made entirely of mathematical formulas. Repeated equations form curved wave rows across the lower part of each side margin and drift horizontally. Clicking the water makes a small formula-built fish leap from the local wave surface and land back in it; splashes are mathematical expressions too. Diffusion, flow matching, probability, stochastic processes, statistics, calculus, linear algebra, and matrix analysis are included. The central reading area stays clear. The ocean pauses for hidden pages or open dialogs. Reduced-motion mode stays still and responds to a water click with a briefly displayed static formula fish.
 
 The original portrait, university emblem, and both research figures are preserved unchanged. Only CSS controls the visible photo composition. Both manuscripts remain labeled under review.
